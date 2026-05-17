@@ -2,6 +2,8 @@
 
 A modern personal finance tracker built with React, TypeScript, MobX, and Material UI.
 
+🚀 **Live demo:** [finance-tracker-app-project.netlify.app](https://finance-tracker-app-project.netlify.app/)
+
 ## Tech Stack
 
 - **React 18** + **TypeScript**
@@ -31,6 +33,7 @@ npm run dev
 ## MobX Store
 
 `financeStore` handles everything:
+
 - CRUD for transactions
 - Computed: balance, monthly summaries, category breakdowns, savings rate
 - Budget limits & spent tracking
